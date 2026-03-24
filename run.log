@@ -1,0 +1,55 @@
+warning: `VIRTUAL_ENV=/lambda/nfs/chuan-ntexas/parameter-golf/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+Track   : metacognition
+Models  : ['claude']
+N_tasks : 50
+Reliability run: enabled
+Generated 50 tasks
+
+[claude]
+   10/50  mean=0.910
+   20/50  mean=0.880
+   30/50  mean=0.840
+   40/50  mean=0.818
+   50/50  mean=0.744
+  final mean: 0.744
+
+[reliability] running second seed...
+[reliability] r = 1.0000
+
+---
+benchmark_score:    0.4500
+discriminability:   0.0000
+construct_validity: 0.5000
+novelty:            1.0000
+reliability:        1.0000
+track:              metacognition
+n_tasks:            50
+cost_usd:           0.09
+runtime_seconds:    556.2
+---
+venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+Track   : metacognition
+Models  : ['claude']
+N_tasks : 20
+Reliability run: enabled
+Generated 20 tasks
+
+[claude]
+   10/20  mean=0.910
+   20/20  mean=0.880
+  final mean: 0.880
+
+[reliability] running second seed...
+[reliability] r = 1.0000
+
+---
+benchmark_score:    0.4500
+discriminability:   0.0000
+construct_validity: 0.5000
+novelty:            1.0000
+reliability:        1.0000
+track:              metacognition
+n_tasks:            20
+cost_usd:           0.03
+runtime_seconds:    223.9
+---
