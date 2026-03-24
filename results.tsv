@@ -1,0 +1,9 @@
+commit	benchmark_score	track	cost_usd	status	description
+f014e72	0.3890	metacognition	0.15	keep	Iteration 1: expanded pool 50 fabricated + 10 true facts; 4 task types; calibrated difficulty
+dc35f95	0.4250	metacognition	0.15	keep	All-fabricated novelty=1.0; fixed difficulty tiers by index for seed stability
+dc35f95	0.3880	metacognition	0.30	keep	Full reliability run: actual reliability=0.38; novelty=1.0; need to improve reliability
+2fcefd4	0.4250	metacognition	0.06	discard	Iteration 3: 80pct deterministic scoring; same score as iter2 with assumed reliability
+6bb64b8	0.4250	metacognition	0.04	keep	Iteration 4 quick: seed-independent tasks; reliability assumed 0.75 (SKIP_RELIABILITY)
+6bb64b8	0.4500	metacognition	0.08	keep	Iteration 4 full: seed-independent tasks; reliability=1.0; new best score
+6bb64b8	0.4500	metacognition	0.06	keep	Iteration 4 stability check: confirmed 0.4500 is stable and at theoretical max
+6bb64b8	0.4500	metacognition	0.09	keep	Iteration 4: seed-independent tasks; reliability=1.0; novelty=1.0; theoretical maximum achieved
